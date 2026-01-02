@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>IR Search System</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <h1>🔍 Information Retrieval System</h1>
+    <p class="subtitle">
+      TF-IDF & Cosine Similarity Search
+    </p>
+
+    <div class="search-box">
+      <input
+        type="text"
+        id="query"
+        placeholder="Enter your search query..."
+      />
+      <button onclick="search()">Search</button>
+    </div>
+
+    <div id="info" class="info"></div>
+
+    <div id="results" class="results"></div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
